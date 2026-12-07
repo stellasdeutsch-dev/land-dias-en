@@ -372,7 +372,16 @@
 
   /* ---------- Сборка ---------- */
   document.title = C.meta.title;
-  var html = visible.map(function (b) { return R[b.type] ? R[b.type](b) : ''; }).join('');
+  /* экраны платформы (мокапы) под блоком: b.shots = [{img, alt, cap}] */
+  function shots(html, b) {
+    if (!b.shots || !b.shots.length) return html;
+    var row = '<div class="wrap mshots" data-stagger>' + b.shots.map(function (s) {
+      return '<figure class="mshot"><div class="mshot__pic">' + img(s.img, s.alt) + '</div><figcaption>' + s.cap + '</figcaption></figure>';
+    }).join('') + '</div>';
+    var i = html.lastIndexOf('</section>');
+    return i < 0 ? html + row : html.slice(0, i) + row + html.slice(i);
+  }
+  var html = visible.map(function (b) { return R[b.type] ? shots(R[b.type](b), b) : ''; }).join('');
   document.getElementById('app').innerHTML = '<main>' + html + '</main>';
 
   /* ---------- Продажи: события, UTM, встроенный браузер, личный срок, закреплённая кнопка, оплата по стране ---------- */
