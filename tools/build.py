@@ -31,7 +31,7 @@ PAGE = """<!doctype html>
 </head>
 <body>
 <div id="app"></div>
-<noscript><p style="padding:24px">Для этой страницы нужен JavaScript. Купить Dias English: <a style="color:#fff" href="{buy}">30 € один раз</a>.</p></noscript>
+<noscript><p style="padding:24px">Для этой страницы нужен JavaScript. Купить Dias English: <a style="color:#fff" href="{buy}">купить на lava.top</a>.</p></noscript>
 </body>
 </html>
 """
