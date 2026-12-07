@@ -1,0 +1,99 @@
+[
+ {
+  "width": 390,
+  "ok": true,
+  "scrollWidth": 390,
+  "height": 21364,
+  "imgs": 84,
+  "broken": [],
+  "hiddenByLayout": 6,
+  "hiddenBad": [],
+  "buyLinks": 25,
+  "buyBad": [],
+  "lavaBad": [],
+  "utmCarried": true,
+  "deadlineShown": 2,
+  "hiddenAfterScroll": [],
+  "overflowEls": [],
+  "quiz": {
+   "done": true
+  },
+  "payPanels": "010",
+  "faqOpen": true,
+  "events": [
+   "landing_view",
+   "deadline_start",
+   "section_view",
+   "sticky_show",
+   "quiz_done",
+   "pay_country",
+   "faq_open"
+  ],
+  "errors": []
+ },
+ {
+  "width": 834,
+  "ok": true,
+  "scrollWidth": 834,
+  "height": 15969,
+  "imgs": 84,
+  "broken": [],
+  "hiddenByLayout": 5,
+  "hiddenBad": [],
+  "buyLinks": 25,
+  "buyBad": [],
+  "lavaBad": [],
+  "utmCarried": true,
+  "deadlineShown": 2,
+  "hiddenAfterScroll": [],
+  "overflowEls": [
+   "IMG.cont__bg"
+  ],
+  "quiz": {
+   "done": true
+  },
+  "payPanels": "010",
+  "faqOpen": true,
+  "events": [
+   "landing_view",
+   "deadline_start",
+   "section_view",
+   "sticky_show",
+   "quiz_done",
+   "pay_country",
+   "faq_open"
+  ],
+  "errors": []
+ },
+ {
+  "width": 1440,
+  "ok": true,
+  "scrollWidth": 1440,
+  "height": 18015,
+  "imgs": 84,
+  "broken": [],
+  "hiddenByLayout": 0,
+  "hiddenBad": [],
+  "buyLinks": 25,
+  "buyBad": [],
+  "lavaBad": [],
+  "utmCarried": true,
+  "deadlineShown": 2,
+  "hiddenAfterScroll": [],
+  "overflowEls": [],
+  "quiz": {
+   "done": true
+  },
+  "payPanels": "010",
+  "faqOpen": true,
+  "events": [
+   "landing_view",
+   "deadline_start",
+   "section_view",
+   "sticky_show",
+   "quiz_done",
+   "pay_country"
+  ],
+  "errors": []
+ }
+]

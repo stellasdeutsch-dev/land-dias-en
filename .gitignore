@@ -1,0 +1,14 @@
+design/
+work/
+qa/shots/
+.DS_Store
+__pycache__/
+qa/figma/
+qa/compare-*.jpg
+design/
+work/
+qa/*.png
+*.mov
+*.MOV
+node_modules/
+.DS_Store
