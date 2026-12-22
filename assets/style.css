@@ -911,3 +911,21 @@ main [id] { scroll-margin-top: 12px; }
 
 /* предметы из ElevenLabs на белом фоне, без вырезания */
 img[src*="newspaper"],img[src*="passport"],img[src*="airplane"],img[src*="boarding-pass"],img[src*="en-obj-"]{mix-blend-mode:multiply}
+
+/* без фото автора: реплики комикса на тёмных плашках, карточки без снимков */
+.spk__ph, .ocard__photo { display: none; }
+.spk h3 { margin-top: 0; }
+.speakers__grid { margin-top: 48px; }
+.ocard__in { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+.ocard__body { padding-left: 4cqw; }
+.crow .panel { background: #1a1a1a; }
+@media (min-width: 761px) { .crow { aspect-ratio: auto; height: clamp(150px, 15vw, 210px); } }
+.crow .panel .bubble, .crow .panel .bubble--b { top: 50% !important; bottom: auto; translate: 0 -50%; }
+.crow .panel .cap, .crow .panel .mark { top: 50%; bottom: auto; transform: translateY(-50%); }
+.crow .panel:has(.mark) .bubble { left: 42% !important; max-width: 54%; }
+@media (max-width: 760px) {
+  .crow .panel, .crow .panel.is-wide, .crow--many .panel, .crow--many .panel:last-child:nth-child(odd) { aspect-ratio: auto; height: 124px; }
+  .crow .panel:has(.barcode) { height: 190px; }
+  .crow .panel:has(.barcode) .cap { top: 26%; }
+}
+@media (max-width: 760px) { .crow .panel:has(.bubble--big) { height: 156px; } }

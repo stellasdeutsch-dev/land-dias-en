@@ -75,7 +75,7 @@
   /* ---------- Помощники ---------- */
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   function src(n) { return BASE + 'media/' + n + '.webp'; }
-  function img(n, alt, cls, eager) {
+  function img(n, alt, cls, eager) { if (/^en-(photo|c\d|ep|strip)-/.test(n)) return '';
     var s = SZ[n] || [800, 600];
     return '<img src="' + src(n) + '" width="' + s[0] + '" height="' + s[1] + '" alt="' + esc(alt || '') + '"' +
       (cls ? ' class="' + cls + '"' : '') + (eager ? ' fetchpriority="high"' : ' loading="lazy"') + ' decoding="async">';
